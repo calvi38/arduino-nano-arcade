@@ -1,0 +1,5 @@
+arcade.dll
+eeprom.bin
+SketchBody.inc
+nano-build/
+__pycache__/
